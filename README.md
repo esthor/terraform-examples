@@ -1807,4 +1807,6 @@ killall "bash"
 
     curl http://localhost:8080/slack/command
 
+Let's see CodeRabbit do some terraform!
+
 
